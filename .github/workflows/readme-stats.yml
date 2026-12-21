@@ -47,28 +47,52 @@ jobs:
       - name: Prepare Assets Directory
         run: mkdir -p assets
 
-      # 4. 產生 Stats Card (個人資料統計)
-      - name: Generate Stats Card
-        run: |
-          curl "http://localhost:9000/api?username=ElvisLo030&show_icons=true&count_private=true&theme=react&hide_border=true&count_private=true" > assets/stats-card.svg
-
-      # 5. 產生 Top Languages (常用語言)
-      - name: Generate Top Langs Card
-        run: |
-          curl "http://localhost:9000/api/top-langs?username=ElvisLo030&layout=compact&theme=react&hide_border=true&count_private=true&langs_count=4" > assets/top-langs.svg
-
-      # 6. 產生 Pin Card (專案釘選)
+      # 4. 產生 Pin Card (專案釘選)
       - name: Generate Pin Cards
         run: |
           # === 設定區 ===
           # 請在這裡列出你想釘選的專案名稱 (用空白分隔)
           # 例如: "FCU-CourseData greendango-store project-c"
-          REPOS="EcoFate EatNow TAICA_FinalProject_DataProcessing 114th_TAICA_HW2"
+          REPOS="HushAsk BetterCSU-Portal CSU-WorkSign EcoFate"
 
           for repo in $REPOS; do
             echo "Generating pin for $repo..."
-            curl "http://localhost:9000/api/pin?username=ElvisLo030&repo=$repo&theme=react&hide_border=true&description_lines_count=1" > assets/pin-$repo.svg
+            curl "http://localhost:9000/api/pin?username=ElvisLo030&repo=$repo&theme=github_dark&bg_color=0a0a0a&title_color=22d3ee&icon_color=22d3ee&text_color=a3a3a3&hide_border=true&description_lines_count=1" > assets/pin-$repo.svg
           done
+
+      # 5. 產生 3D 貢獻圖 (yoshi389111/github-profile-3d-contrib)
+      - name: Generate 3D Contribution Chart
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.PAT_1 }}
+          USERNAME: ElvisLo030
+          SETTING_JSON: conf/github-profile-3d-contrib.json
+
+      - name: Move 3D Chart Into Assets
+        run: |
+          mv profile-3d-contrib/profile-3d-contrib.svg assets/profile-3d-contrib.svg
+          rm -rf profile-3d-contrib
+
+      # 6. 產生活動曲線 (Ashutosh00710/github-readme-activity-graph，公開服務額度不足，改本地跑)
+      - name: Checkout Activity Graph Source
+        uses: actions/checkout@v4
+        with:
+          repository: Ashutosh00710/github-readme-activity-graph
+          path: activity-graph-tool
+
+      - name: Generate Activity Graph
+        env:
+          TOKEN: ${{ secrets.PAT_1 }}
+          PORT: 5100
+        run: |
+          cd activity-graph-tool
+          npm install
+          npm run build
+          MAIN=$(find dist -name main.js -not -path '*/node_modules/*' | head -1)
+          nohup node "$MAIN" > /dev/null 2>&1 &
+          for i in $(seq 1 30); do curl -sf http://localhost:5100/ > /dev/null && break; sleep 1; done
+          curl -sf "http://localhost:5100/graph?username=ElvisLo030&bg_color=0a0a0a&color=a3a3a3&line=22d3ee&point=fafafa&area=true&area_color=22d3ee&title_color=22d3ee&hide_border=true&custom_title=~/activity" > ../assets/activity-graph.svg
+          grep -q '<svg' ../assets/activity-graph.svg
 
       # 7. 上傳變更
       - name: Commit & Push Changes
@@ -96,9 +120,9 @@ jobs:
           echo "## ✅ Workflow Completed Successfully" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "- **User:** ElvisLo030" >> $GITHUB_STEP_SUMMARY
-          echo "- **Theme:** react" >> $GITHUB_STEP_SUMMARY
-          echo "- **Stats Card Size:** $(wc -c < assets/stats-card.svg) bytes" >> $GITHUB_STEP_SUMMARY
-          echo "- **Top Langs Size:** $(wc -c < assets/top-langs.svg) bytes" >> $GITHUB_STEP_SUMMARY
+          echo "- **Theme:** github_dark (ElvisBlog cyan)" >> $GITHUB_STEP_SUMMARY
+          echo "- **Activity Graph Size:** $(wc -c < assets/activity-graph.svg) bytes" >> $GITHUB_STEP_SUMMARY
+          echo "- **3D Contrib Size:** $(wc -c < assets/profile-3d-contrib.svg) bytes" >> $GITHUB_STEP_SUMMARY
           echo "- **Pin Cards Generated:** $(ls assets/pin-*.svg 2>/dev/null | wc -l)" >> $GITHUB_STEP_SUMMARY
           echo "- **Execution Time:** ${MINUTES}m ${SECONDS}s" >> $GITHUB_STEP_SUMMARY
           echo "- **Updated:** $(date -u '+%Y-%m-%d %H:%M:%S UTC')" >> $GITHUB_STEP_SUMMARY
