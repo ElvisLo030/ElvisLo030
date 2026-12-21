@@ -22,22 +22,22 @@ elvis@taiwan:~$ cat about.txt
 **Building with**
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-0a0a0a?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-0a0a0a?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-0a0a0a?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-0a0a0a?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
   <img src="https://img.shields.io/badge/Astro-0a0a0a?style=flat-square&logo=astro&logoColor=FF5D01" alt="Astro" />
+  <img src="https://img.shields.io/badge/React-0a0a0a?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-0a0a0a?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/HTML5-0a0a0a?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS-0a0a0a?style=flat-square&logo=css&logoColor=663399" alt="CSS" />
-  <img src="https://img.shields.io/badge/Cloudflare_Workers-0a0a0a?style=flat-square&logo=cloudflareworkers&logoColor=F38020" alt="Cloudflare Workers" />
 </p>
 
-**Learning**
+**Infra & DevOps**
 
 <p>
-  <img src="https://img.shields.io/badge/Python-0a0a0a?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-0a0a0a?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Vue.js-0a0a0a?style=flat-square&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/PostgreSQL-0a0a0a?style=flat-square&logo=postgresql&logoColor=699ECA" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-0a0a0a?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/OrbStack-0a0a0a?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PGRlZnM+PHJhZGlhbEdyYWRpZW50IGlkPSJnIiBjeD0iMzUlIiBjeT0iMzAlIiByPSI3NSUiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI0YwQUJGQyIvPjxzdG9wIG9mZnNldD0iLjU1IiBzdG9wLWNvbG9yPSIjQTg1NUY3Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNEMxRDk1Ii8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiIGZpbGw9InVybCgjZykiLz48L3N2Zz4=" alt="OrbStack" />
+  <img src="https://img.shields.io/badge/Cloudflare-0a0a0a?style=flat-square&logo=cloudflare&logoColor=F38020" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/AWS_EC2-0a0a0a?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkY5OTAwIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEyIiByeD0iMS41Ii8+PHJlY3QgeD0iOS41IiB5PSI5LjUiIHdpZHRoPSI1IiBoZWlnaHQ9IjUiLz48cGF0aCBkPSJNOSAydjRNMTUgMnY0TTkgMTh2NE0xNSAxOHY0TTIgOWg0TTIgMTVoNE0xOCA5aDRNMTggMTVoNCIvPjwvc3ZnPg==" alt="AWS EC2" />
+  <img src="https://img.shields.io/badge/Google_Cloud-0a0a0a?style=flat-square&logo=googlecloud&logoColor=4285F4" alt="Google Cloud" />
 </p>
 
 **AI tools**
@@ -45,10 +45,23 @@ elvis@taiwan:~$ cat about.txt
 <p>
   <img src="https://img.shields.io/badge/Claude-0a0a0a?style=flat-square&logo=claude&logoColor=D97757" alt="Claude" />
   <img src="https://img.shields.io/badge/Claude_Code-0a0a0a?style=flat-square&logo=anthropic&logoColor=F0EEE6" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/ClaudeDuet-0a0a0a?style=flat-square&logo=claude&logoColor=D97757" alt="ClaudeDuet" />
   <img src="https://img.shields.io/badge/ChatGPT-0a0a0a?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTBBMzdGIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjEgMTJhOCA4IDAgMCAxLTExLjYgNy4xTDQgMjAuNWwxLjQtNC45QTggOCAwIDEgMSAyMSAxMnoiLz48L3N2Zz4=" alt="ChatGPT" />
   <img src="https://img.shields.io/badge/Codex-0a0a0a?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTBBMzdGIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCA3bDUgNS01IDVNMTIgMThoOCIvPjwvc3ZnPg==" alt="Codex" />
+  <img src="https://img.shields.io/badge/Grok-0a0a0a?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0ZBRkFGQSI+PHBhdGggZD0iTTEyIDJsMi4yIDcuOEwyMiAxMmwtNy44IDIuMkwxMiAyMmwtMi4yLTcuOEwyIDEybDcuOC0yLjJ6Ii8+PC9zdmc+" alt="Grok" />
+  <img src="https://img.shields.io/badge/GrokBot-0a0a0a?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkFGQUZBIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHJlY3QgeD0iNCIgeT0iOCIgd2lkdGg9IjE2IiBoZWlnaHQ9IjEyIiByeD0iMyIvPjxwYXRoIGQ9Ik0xMiA4VjRNOSAxNGguMDFNMTUgMTRoLjAxIi8+PC9zdmc+" alt="GrokBot" />
   <img src="https://img.shields.io/badge/Obsidian-0a0a0a?style=flat-square&logo=obsidian&logoColor=A88BFA" alt="Obsidian" />
   <img src="https://img.shields.io/badge/Warp-0a0a0a?style=flat-square&logo=warp&logoColor=01A4FF" alt="Warp" />
+</p>
+
+### `~/homelab`
+
+Self-hosting a small homelab for storage, DNS and smart-home tinkering.
+
+<p>
+  <img src="https://img.shields.io/badge/Proxmox-0a0a0a?style=flat-square&logo=proxmox&logoColor=E57000" alt="Proxmox" />
+  <img src="https://img.shields.io/badge/TrueNAS-0a0a0a?style=flat-square&logo=truenas&logoColor=0095D5" alt="TrueNAS" />
+  <img src="https://img.shields.io/badge/Home_Assistant-0a0a0a?style=flat-square&logo=homeassistant&logoColor=18BCF2" alt="Home Assistant" />
 </p>
 
 ### `~/projects`
